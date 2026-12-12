@@ -1,0 +1,213 @@
+# Papers shown in this section. Each entry becomes one tile, in this order.
+#
+# - title: Short name                  (required)
+#   image: file.png                    (required; a file in assets/)
+#   links:                             (shown as [label] buttons)
+#     - label: arXiv
+#       url: https://arxiv.org/abs/...
+#     - label: code
+#       url:                           (empty url = plain text, no link)
+#   description: "Text shown on the tile"   (required; wrapping in double quotes is recommended)
+#   venue: ICLR26                      (optional; green badge)
+#   award: Oral                        (optional; gold badge, needs venue)
+
+- title: MCA
+  image: mca.png
+  links:
+    - label: EMNLP
+      url:
+    - label: arXiv
+      url: https://arxiv.org/abs/2510.15543
+    - label: code
+      url:
+  description: "MCA: Modality Composition Awareness for Robust Composed Multimodal Retrieval"
+  venue: EMNLP26
+
+- title: MLLMCLIP
+  image: mllmclip.png
+  links:
+    - label: EMNLP
+      url:
+    - label: arXiv
+      url:
+    - label: code
+      url:
+  description: "MLLMCLIP: Feature-Level Distillation of MLLM for Robust Vision-Language Representations"
+  venue: EMNLP26
+
+- title: Syn-Omni
+  image: synomni.png
+  links:
+    - label: EMNLP
+      url:
+    - label: arXiv
+      url:
+    - label: code
+      url:
+  description: "Syn-Omni: Structured Specialization and Progressive Collaboration for Omnimodal Embeddings"
+  venue: EMNLP26
+
+- title: DynaVieW
+  image: dynaview.png
+  links:
+    - label: ICML
+      url: https://icml.cc/virtual/2026/poster/65080
+    - label: arXiv
+      url: https://arxiv.org/abs/2607.04112
+    - label: code
+      url: https://github.com/Silin159/DynaVieW
+  description: "DynaVieW: Schema-Guided World Modeling for Understanding Hierarchical Visual Dynamics"
+  venue: ICML26
+
+- title: LRPO
+  image: lrpo.png
+  links:
+    - label: ICML
+      url: https://icml.cc/virtual/2026/poster/66718
+    - label: arXiv
+      url: https://arxiv.org/abs/2605.25360
+    - label: code
+      url: https://github.com/Guochry/LRPO
+  description: "Learning to Route Languages for Multilingual Policy Optimization"
+  venue: ICML26
+
+- title: DeepResonance
+  image: deepresonance.png
+  links:
+    - label: EMNLP
+      url: https://aclanthology.org/2025.emnlp-main.653/
+    - label: arXiv
+      url: https://arxiv.org/abs/2502.12623
+    - label: code
+      url: https://github.com/sony/DeepResonance
+  description: "DeepResonance: Enhancing Multimodal Music Understanding via Music-centric Multi-way Instruction Tuning"
+  venue: EMNLP25
+
+- title: CARE
+  image: care.png
+  links:
+    - label: EMNLP
+      url: https://aclanthology.org/2025.emnlp-main.1669/
+    - label: arXiv
+      url: https://arxiv.org/abs/2504.05154
+    - label: data
+      url: https://github.com/Guochry/CARE
+  description: "CARE: Assessing the Impact of Multilingual Human Preference Learning on Cultural Awareness"
+  venue: EMNLP25
+
+- title: BiAug
+  image: biaug.png
+  links:
+    - label: MRR@ICCV25
+      url:
+    - label: arXiv
+      url: https://arxiv.org/abs/2310.01330
+  description: "Towards reporting bias in visual-language datasets: bimodal augmentation by decoupling object-attribute association"
+  venue: ICCV25 MRR Workshop
+
+- title: GLOV
+  image: glov.png
+  links:
+    - label: TMLR
+      url:
+    - label: arXiv
+      url: https://arxiv.org/abs/2410.06154
+  description: "GLOV: Guided Large Language Models as Implicit Optimizers for Vision Language Models"
+  venue: TMLR
+
+- title: Music-to-MVD
+  image: mvd.png
+  links:
+    - label: RepL4NLP@NAACL25
+      url: https://aclanthology.org/2025.repl4nlp-1.4.pdf
+    - label: arXiv
+      url: https://arxiv.org/abs/2503.11190
+  description: "Cross-Modal Learning for Music-to-Music-Video Description Generation"
+  venue: NAACL25 RepL4NLP Workshop
+
+- title: VinaBench
+  image: vinabench.png
+  links:
+    - label: CVPR
+      url:
+    - label: arXiv
+      url: https://arxiv.org/abs/2503.20871
+    - label: data
+      url: https://silin159.github.io/Vina-Bench/
+  description: "VinaBench: Benchmark for Faithful and Consistent Visual Narratives"
+  venue: CVPR25
+
+- title: OpenMU
+  image: openmu.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2410.15573
+    - label: data
+      url: https://huggingface.co/datasets/Sony/OpenMU-Bench
+    - label: demo
+      url: https://mzhaojp22.github.io/open_music_understanding/
+  description: "OpenMU: Your Swiss Army Knife for Music Understanding"
+  venue: ISMIR2024 Late Breaking Demos
+
+- title: DiffuCOMET
+  image: diffcomet.png
+  image_link: https://arxiv.org/abs/2402.17011
+  links:
+    - label: ACL
+      url: https://aclanthology.org/2024.acl-long.264/
+    - label: arXiv
+      url: https://arxiv.org/abs/2402.17011
+    - label: code
+      url: https://github.com/Silin159/DiffuCOMET
+  description: "DiffuCOMET: Contextual Commonsense Knowledge Diffusion"
+  venue: ACL24
+
+- title: CyCLIPs/CyCLAPs
+  image: cyclips.png
+  image_link: https://arxiv.org/abs/2310.13267
+  links:
+    - label: ACL
+      url: https://aclanthology.org/2024.findings-acl.293/
+    - label: arXiv
+      url: https://arxiv.org/abs/2310.13267
+  description: "On the Language Encoder of Contrastive Cross-modal Models"
+  venue: ACL24
+
+- title: DIIR
+  image: diir.png
+  image_link: https://arxiv.org/abs/2403.15737
+  links:
+    - label: ACL
+      url: https://aclanthology.org/2024.findings-acl.782/
+    - label: arXiv
+      url: https://arxiv.org/abs/2403.15737
+    - label: code
+      url: https://github.com/zhouhanxie/DIIR
+  description: "Few-shot Dialogue Strategy Learning for Motivational Interviewing via Inductive Reasoning"
+  venue: ACL24
+
+- title: PeaCok
+  image: personas.png
+  image_link: https://arxiv.org/abs/2305.02364
+  links:
+    - label: ACL
+      url: https://aclanthology.org/2023.acl-long.362/
+    - label: arXiv
+      url: https://arxiv.org/abs/2305.02364
+    - label: code
+      url: https://github.com/Silin159/PeaCoK
+  description: "PeaCoK: Persona Commonsense Knowledge for Consistent and Engaging Narratives<br>(Outstanding Paper Award)"
+  venue: ACL23
+
+- title: ComFact
+  image: comfact.png
+  image_link: https://aclanthology.org/2022.findings-emnlp.120/
+  links:
+    - label: EMNLP
+      url: https://aclanthology.org/2022.findings-emnlp.120/
+    - label: arXiv
+      url: https://arxiv.org/abs/2210.12678
+    - label: code
+      url: https://github.com/epfl-nlp/ComFact
+  description: "ComFact: A Benchmark for Linking Contextual Commonsense Knowledge"
+  venue: EMNLP22 Findings

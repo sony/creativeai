@@ -1,0 +1,364 @@
+# Papers shown in this section. Each entry becomes one tile, in this order.
+#
+# - title: Short name                  (required)
+#   image: file.png                    (required; a file in assets/)
+#   links:                             (shown as [label] buttons)
+#     - label: arXiv
+#       url: https://arxiv.org/abs/...
+#     - label: code
+#       url:                           (empty url = plain text, no link)
+#   description: "Text shown on the tile"   (required; wrapping in double quotes is recommended)
+#   venue: ICLR26                      (optional; green badge)
+#   award: Oral                        (optional; gold badge, needs venue)
+
+- title: LLM2Fx-Tools
+  image: 2ls_main.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2512.01559
+    - label: demo
+      url: https://seungheondoh.github.io/llm2fx-tools-demo/
+  description: "Tool Calling For Music Post-Production"
+  venue: ICLR26
+
+- title: MEGAMI
+  image: megami.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2511.08040
+    - label: code
+      url: https://github.com/SonyResearch/megami
+    - label: demo
+      url: https://sonyresearch.github.io/MEGAMI/
+  description: "Automatic music mixing using a generative model of effect embeddings"
+  venue: ICASSP26
+
+- title: Sampling Identification
+  image: sampleid.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2510.11507
+    - label: code
+      url: https://github.com/sony/sampleid/
+  description: "Automatic Music Sample Identification with Multi-Track Contrastive Learning"
+  venue: ICASSP26
+
+- title: Lyrics Matching
+  image: lyrics_icassp26.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2510.08176
+    - label: code
+      url: https://github.com/helemanc/audio-based-lyrics-matching
+  description: "Leveraging Whisper Embeddings for Audio-based Lyrics Matching"
+  venue: ICASSP26
+
+- title: Training Data Attribution
+  image: tda_icml_2.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2506.18312
+  description: "Large-Scale Training Data Attribution for Music Generative Models via Unlearning"
+  venue: NeurIPS25 Creative AI
+
+- title: Beyond GenAI Music
+  image: limits_genAI.png
+  links:
+    - label: url
+      url: https://transactions.ismir.net/articles/10.5334/tismir.256
+  description: "Reductive, exclusionary, normalising: The limits of generative AI music"
+  venue: TISMIR
+
+- title: LLM2FX
+  image: llm2fx.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2505.20770
+    - label: code
+      url: https://github.com/SonyResearch/LLM2Fx
+    - label: demo
+      url: https://seungheondoh.github.io/llm2fx-demo/
+    - label: dataset
+      url: https://huggingface.co/collections/seungheondoh/llm2fx-6821b961b982fe1eab1b00bf
+  description: "Can Large Language Models Predict Audio Effects Parameters from Natural Language?"
+  venue: WASPAA25
+
+- title: Vocal Effects Style Transfer
+  image: diffvox2.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2505.11315
+    - label: code
+      url: https://github.com/SonyResearch/diffvox
+    - label: demo
+      url: https://huggingface.co/spaces/yoyolicoris/diffvox
+  description: "Inference-Time Optimisation for Vocal Effects Style Transfer using DiffVox"
+  venue: WASPAA25
+
+- title: Fx-Encoder++
+  image: fx-encoder_pp.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2507.02273
+    - label: code
+      url: https://github.com/SonyResearch/Fx-Encoder_PlusPlus
+  description: "SOTA Fx representation: Extract instrument-wise audio effects representations from music mixtures"
+  venue: ISMIR25
+
+- title: ITO-Master
+  image: ITO-Master.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2506.16889
+    - label: code
+      url: https://github.com/SonyResearch/ITO-Master
+    - label: demo
+      url: https://huggingface.co/spaces/jhtonyKoo/ITO-Master
+  description: "Inference Time Optimization for Music Mastering Style Transfer"
+  venue: ISMIR25
+
+- title: GRAFx (ext.)
+  image: grafx_jaes.png
+  links:
+    - label: JAES
+      url: https://aes2.org/publications/elibrary-page/?id=22917
+    - label: code
+      url: https://github.com/sh-lee97/grafx-prune/tree/main
+    - label: demo
+      url: https://sh-lee97.github.io/grafx-prune/
+  description: "Reverse Engineering of Music Mixing Graphs with Differentiable Processors and Iterative Pruning"
+  venue: JAES
+
+- title: CLEWS
+  image: CLEWS.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2502.16936
+  description: "Supervised contrastive learning from weakly-labeled audio segments for musical version matching"
+  venue: ICML25
+
+- title: MFM as Generic Booster
+  image: mfm_booster.png
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=kHl4JzyNzF
+    - label: arXiv
+      url: https://arxiv.org/abs/2411.01135
+  description: "Music Foundation Model as Generic Booster for Music Downstream Tasks"
+  venue: TMLR
+
+- title: DiffVox
+  image: diffvox.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2504.14735
+    - label: code
+      url: https://github.com/SonyResearch/diffvox
+    - label: demo
+      url: https://huggingface.co/spaces/yoyolicoris/diffvox
+    - label: audio
+      url: https://iamycy.github.io/diffvox-demo
+  description: "DiffVox: A Differentiable Model for Capturing and Analysing Professional Effects Distributions"
+  venue: DAFx25
+
+- title: Variable Bitrate RVQ
+  image: VRVQ_format.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2410.06016
+  description: "VRVQ: Variable Bitrate Residual Vector Quantization for Audio Compression"
+  venue: ICASSP25
+
+- title: Instr. Timbre Transfer
+  image: diff_timbre_transfer_format.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2409.06096
+    - label: code
+      url: https://github.com/sony/diffusion-timbre-transfer
+    - label: demo
+      url: https://sony.github.io/diffusion-timbre-transfer
+  description: "Latent Diffusion Bridges for Unsupervised Musical Audio Timbre Transfer"
+  venue: ICASSP25
+
+- title: Mixing Graph Estimation
+  image: grafx.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2406.01049
+    - label: code
+      url: https://github.com/sh-lee97/grafx-prune/tree/main
+    - label: demo
+      url: https://sh-lee97.github.io/grafx-prune/
+  description: "Searching For Music Mixing Graphs: A Pruning Approach"
+  venue: DAFx24
+
+- title: Guitar Amp. Modeling
+  image: guitarampmodeling.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2406.15751
+  description: "Improving Unsupervised Clean-to-Rendered Guitar Tone Transformation Using GANs and Integrated Unaligned Clean Data"
+  venue: DAFx24
+
+- title: Text-to-Music Editing
+  image: musicmagus.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2402.06178
+    - label: code
+      url: https://github.com/ldzhangyx/MusicMagus
+    - label: demo
+      url: https://wry-neighbor-173.notion.site/MusicMagus-Zero-Shot-Text-to-Music-Editing-via-Diffusion-Models-8f55a82f34944eb9a4028ca56c546d9d
+  description: "MusicMagus: Zero-Shot Text-to-Music Editing via Diffusion Models"
+  venue: IJCAI24
+
+- title: Instr.-Agnostic Trans.
+  image: timbretrap.png
+  links:
+    - label: IEEE
+      url: https://ieeexplore.ieee.org/document/10446141
+    - label: arXiv
+      url: https://arxiv.org/abs/2309.15717
+  description: "Timbre-Trap: A Low-Resource Framework for Instrument-Agnostic Music Transcription"
+  venue: ICASSP24
+
+- title: Vocal Restoration
+  image: vrdmg.png
+  links:
+    - label: IEEE
+      url: https://ieeexplore.ieee.org/document/10446423
+    - label: arXiv
+      url: https://arxiv.org/abs/2309.06934
+    - label: demo
+      url: https://carlosholivan.github.io/demos/audio-restoration-2023.html
+  description: "VRDMG: Vocal Restoration via Diffusion Posterior Sampling with Multiple Guidance"
+  venue: ICASSP24
+
+- title: hFT-Transformer
+  image: hfttransformer.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2307.04305
+    - label: code
+      url: https://github.com/sony/hFT-Transformer
+  description: "Automatic Piano Transcription with Hierarchical Frequency-Time Transformer"
+  venue: ISMIR23
+
+- title: Automatic Music Tagging
+  image: ResAtt.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2302.08136
+  description: "An Attention-based Approach To Hierarchical Multi-label Music Instrument Classification"
+  venue: ICASSP23
+
+- title: Vocal Dereverberation
+  image: dereverb.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2211.04124
+    - label: demo
+      url: https://koichi-saito-sony.github.io/unsupervised-vocal-dereverb/
+  description: "Unsupervised Vocal Dereverberation with Diffusion-based Generative Models"
+  venue: ICASSP23
+
+- title: Mixing Style Transfer
+  image: mixstyletransfer.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2211.02247
+    - label: code
+      url: https://github.com/jhtonyKoo/music_mixing_style_transfer
+    - label: demo
+      url: https://jhtonykoo.github.io/MixingStyleTransfer/
+  description: "Music Mixing Style Transfer: A Contrastive Learning Approach to Disentangle Audio Effects"
+  venue: ICASSP23
+
+- title: Music Transcription
+  image: amt.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2210.05148
+    - label: code
+      url: https://github.com/sony/DiffRoll
+    - label: demo
+      url: https://sony.github.io/DiffRoll/
+  description: "DiffRoll: Diffusion-based Generative Music Transcription with Unsupervised Pretraining Capability"
+  venue: ICASSP23
+
+- title: Singing Voice Vocoder
+  image: vocoder.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2210.07508
+    - label: demo
+      url: https://t-naoya.github.io/hdm/
+  description: "Hierarchical Diffusion Models for Singing Voice Neural Vocoder"
+  venue: ICASSP23
+
+- title: Distortion Effect Removal
+  image: deeffect.png
+  links:
+    - label: poster
+      url: https://ismir2022program.ismir.net/poster_113.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2202.01664
+    - label: demo
+      url: https://joimort.github.io/distortionremoval/
+  description: "Distortion Audio Effects: Learning How to Recover the Clean Signal"
+  venue: ISMIR22
+
+- title: Automatic Music Mixing
+  image: automix.png
+  links:
+    - label: poster
+      url: https://ismir2022program.ismir.net/poster_11.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2208.11428
+    - label: code
+      url: https://github.com/sony/fxnorm-automix
+    - label: demo
+      url: https://marco-martinez-sony.github.io/FxNorm-automix/
+  description: "Automatic Music Mixing with Deep Learning and Out-of-Domain Data"
+  venue: ISMIR22
+
+- title: Sound Separation
+  image: srcsep.png
+  image_link: https://ieeexplore.ieee.org/document/9746317
+  links:
+    - label: IEEE
+      url: https://ieeexplore.ieee.org/document/9746317
+  description: "Music Source Separation with Deep Equilibrium Models"
+  venue: ICASSP22
+
+- title: Automatic DJ Transition
+  image: djtransgan.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2110.06525
+    - label: code
+      url: https://github.com/ChenPaulYu/DJtransGAN
+    - label: demo
+      url: https://paulyuchen.com/djtransgan-icassp2022/
+  description: "Automatic DJ Transitions with Differentiable Audio Effects and Generative Adversarial Networks"
+  venue: ICASSP22
+
+- title: Singing Voice Conversion
+  image: svc.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2210.11096
+    - label: demo
+      url: https://t-naoya.github.io/rosvc/
+  description: "Robust One-Shot Singing Voice Conversion"
+
+- title: Sound Separation
+  image: enoch_arden.jpg
+  image_link: https://www.youtube.com/watch?v=EWYxJGmw0Ng
+  links:
+    - label: video
+      url: https://www.youtube.com/watch?v=EWYxJGmw0Ng
+    - label: site
+      url: https://www.sony.com/en/SonyInfo/technology/stories/AI_Sound_Separation/
+  description: "Glenn Gould and Kanji Ishimaru 2021: A collaboration with AI Sound Separation after 60 years"

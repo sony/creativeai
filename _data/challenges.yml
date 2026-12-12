@@ -1,0 +1,65 @@
+# Papers shown in this section. Each entry becomes one tile, in this order.
+#
+# - title: Short name                  (required)
+#   image: file.png                    (required; a file in assets/)
+#   links:                             (shown as [label] buttons)
+#     - label: arXiv
+#       url: https://arxiv.org/abs/...
+#     - label: code
+#       url:                           (empty url = plain text, no link)
+#   description: "Text shown on the tile"   (required; wrapping in double quotes is recommended)
+#   venue: ICLR26                      (optional; green badge)
+#   award: Oral                        (optional; gold badge, needs venue)
+
+- title: DCASE Challenge Task 3
+  image: DCASE.png
+  links:
+    - label: DCASE Challenge2026
+      url: https://dcase.community/challenge2026/task-semantic-acoustic-imaging-for-sound-event-localization-and-detection-from-spatial-audio-and-audiovisual-scenes
+  description: "Semantic Acoustic Imaging for Sound Event Localization and Detection from Spatial Audio and Audiovisual Scenes"
+
+- title: CPD Challenge 2025
+  image: cpdc2025_image.jpg
+  image_link: https://www.aicrowd.com/challenges/commonsense-persona-grounded-dialogue-challenge-2025
+  links:
+    - label: CPD Challenge 2025
+      url: https://www.aicrowd.com/challenges/commonsense-persona-grounded-dialogue-challenge-2025
+  description: "Commonsense Persona-grounded Dialogue Challenge 2025"
+
+- title: SVG Challenge 2024
+  image: svgc.png
+  image_link: https://www.aicrowd.com/challenges/sounding-video-generation-svg-challenge-2024
+  links:
+    - label: SVG Challenge 2024
+      url: https://www.aicrowd.com/challenges/sounding-video-generation-svg-challenge-2024
+  description: "Sounding Video Generation Challenge 2024"
+
+- title: CPD Challenge 2023
+  image: cpdc.png
+  image_link: https://www.aicrowd.com/challenges/commonsense-persona-grounded-dialogue-challenge-2023
+  links:
+    - label: CPD Challenge 2023
+      url: https://www.aicrowd.com/challenges/commonsense-persona-grounded-dialogue-challenge-2023
+  description: "Commonsense Persona-grounded Dialogue Challenge"
+
+- title: SDX Challenge 2023
+  image: SDX.png
+  image_link: https://www.aicrowd.com/challenges/sound-demixing-challenge-2023
+  links:
+    - label: site
+      url: https://www.aicrowd.com/challenges/sound-demixing-challenge-2023
+    - label: paper (music)
+      url: https://transactions.ismir.net/articles/10.5334/tismir.171
+    - label: paper (cinematic)
+      url: https://transactions.ismir.net/articles/10.5334/tismir.172
+  description: "Sound Demixing Challenge 2023"
+
+- title: MDX Challenge 2021
+  image: MDX.png
+  image_link: https://mdx-workshop.github.io/
+  links:
+    - label: site
+      url: https://mdx-workshop.github.io/
+    - label: frontiers
+      url: https://www.frontiersin.org/articles/10.3389/frsip.2021.808395/full
+  description: "Music Demixing Challenge 2021"

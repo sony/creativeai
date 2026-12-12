@@ -1,0 +1,331 @@
+# Papers shown in this section. Each entry becomes one tile, in this order.
+#
+# - title: Short name                  (required)
+#   image: file.png                    (required; a file in assets/)
+#   links:                             (shown as [label] buttons)
+#     - label: arXiv
+#       url: https://arxiv.org/abs/...
+#     - label: code
+#       url:                           (empty url = plain text, no link)
+#   description: "Text shown on the tile"   (required; wrapping in double quotes is recommended)
+#   venue: ICLR26                      (optional; green badge)
+#   award: Oral                        (optional; gold badge, needs venue)
+
+- title: OmniUE
+  image: OmniUE.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2608.27044
+    - label: demo
+      url: https://wywywang.github.io/omniue-demo/
+  description: "Omni-Interactive Universal Embedder"
+  venue: NeurIPS26
+
+- title: Disen-Forcing
+  image: Disen-Forcing.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2611.02822
+    - label: code
+      url: https://github.com/Dijkstra14/Disen-Forcing
+    - label: demo
+      url: https://disen-forcing.github.io/
+  description: "Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion"
+  venue: NeurIPS26
+
+- title: ELMA
+  image: ELMA.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2610.13549
+    - label: code
+      url: https://github.com/shun31y/elmabench
+    - label: demo
+      url: https://elma-dataset.github.io/
+    - label: dataset
+      url: https://huggingface.co/datasets/shun31y/ELMA
+  description: "ELMA: Benchmarking Anaphoric Compositions for Long-Term Text-to-Motion Generation"
+  venue: NeurIPS26
+
+- title: ST-AudioLM
+  image: ST-AudioLM.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2606.14141
+    - label: code
+      url: https://github.com/SonyResearch/ST-AudioLM
+    - label: demo
+      url: https://arxiv.org/abs/2606.14141
+    - label: dataset
+      url: https://huggingface.co/datasets/HBoh/ST-AudioQA
+  description: "Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources"
+  venue: EMNLP26
+
+- title: Step-by-Step V2A
+  image: StepByStepV2A.png
+  links:
+    - label: Springer
+      url: https://link.springer.com/chapter/10.1007/978-3-032-37020-4_37
+    - label: arXiv
+      url: https://arxiv.org/abs/2506.20995
+    - label: demo
+      url: https://ahykw.github.io/sbsv2a/
+  description: "Step-by-Step Video-to-Audio Synthesis via Negative Audio Guidance"
+  venue: ECCV26
+
+- title: Spectral Alignment (SPA)
+  image: SPA.png
+  links:
+    - label: Springer
+      url: https://link.springer.com/chapter/10.1007/978-3-032-37450-9_1
+    - label: arXiv
+      url: https://arxiv.org/abs/2607.22091
+    - label: code
+      url: https://github.com/SonyResearch/SPA
+  description: "Spectral Prior for Reducing Exposure Bias in Diffusion Models"
+  venue: ECCV26
+
+- title: Odoriko
+  image: Odoriko.png
+  links:
+    - label: Springer
+      url: https://link.springer.com/chapter/10.1007/978-3-032-37435-6_26
+    - label: arXiv
+      url: https://arxiv.org/abs/2606.21135
+    - label: demo
+      url: https://dsshim0125.github.io/odoriko.github.io/
+  description: "Odoriko: A Shape-Aware Multimodal Diffusion Framework for Human Motion"
+  venue: ECCV26
+
+- title: PAVAS
+  image: PAVAS.png
+  links:
+    - label: CVF
+      url: https://openaccess.thecvf.com/content/CVPR2026/html/Hyun-Bin_PAVAS_Physics-Aware_Video-to-Audio_Synthesis_CVPR_2026_paper.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2512.08282
+    - label: code
+      url: https://github.com/SonyResearch/PAVAS
+    - label: demo
+      url: https://physics-aware-video-to-audio-synthesis.github.io/
+  description: "PAVAS: a framework for generating physically plausible audio from video, by integrating physics estimation"
+  venue: CVPR26
+  award: Oral
+
+- title: Echoes Over Time
+  image: EchoesOverTime.png
+  links:
+    - label: CVF
+      url: https://openaccess.thecvf.com/content/CVPR2026/html/Simon_Echoes_Over_Time_Unlocking_Length_Generalization_in_Video-to-Audio_Generation_Models_CVPR_2026_paper.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2602.20981
+    - label: demo
+      url: https://echoesovertime.github.io/
+  description: "Echoes Over Time: Unlocking Length Generalization in Video-to-Audio Generation Models"
+  venue: CVPR26
+
+- title: VIRTUE
+  image: VIRTUE.png
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=H4RgGzx4iL
+    - label: arXiv
+      url: https://arxiv.org/abs/2510.00523
+    - label: code
+      url: https://github.com/sony/virtue
+    - label: dataset
+      url: https://huggingface.co/datasets/Sony/SCaR-Eval
+    - label: collection
+      url: https://huggingface.co/collections/Sony/virtue
+  description: "VIRTUE: Visual-Interactive Text-Image Universal Embedder"
+  venue: ICLR26
+
+- title: Diffiner for SE & SS
+  image: Diffiner4SEandSS.png
+  links:
+    - label: IEEE
+      url: https://ieeexplore.ieee.org/document/11393528
+    - label: arXiv
+      url: https://arxiv.org/abs/2305.05857
+  description: "A diffusion-based post-processor for perceptually improving speech enhancement and separation outputs"
+  venue: TASLP
+
+- title: CCStereo
+  image: CCStereo.png
+  links:
+    - label: ACM
+      url: https://dl.acm.org/doi/10.1145/3746027.3754919
+    - label: arXiv
+      url: https://arxiv.org/abs/2501.02786
+    - label: code
+      url: https://github.com/SonyResearch/CCStereo
+  description: "CCStereo: Audio-Visual Contextual and Contrastive Learning for Binaural Audio Generation"
+  venue: ACMMM25
+
+- title: TITAN-Guide
+  image: TITAN-Guide.png
+  links:
+    - label: CVF
+      url: https://openaccess.thecvf.com/content/ICCV2025/html/Simon_TITAN-Guide_Taming_Inference-Time_Alignment_for_Guided_Text-to-Video_Diffusion_Models_ICCV_2025_paper.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2508.00289
+    - label: code
+      url: https://github.com/sony/titan-guide
+    - label: demo
+      url: https://titanguide.github.io/
+  description: "TITAN-Guide: Taming Inference-Time AligNment for Guided Text-to-Video Diffusion Models"
+  venue: ICCV25
+
+- title: MMAudio
+  image: MMAudio.png
+  links:
+    - label: CVF
+      url: https://openaccess.thecvf.com/content/CVPR2025/html/Cheng_MMAudio_Taming_Multimodal_Joint_Training_for_High-Quality_Video-to-Audio_Synthesis_CVPR_2025_paper.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2412.15322
+    - label: code
+      url: https://github.com/hkchengrex/MMAudio
+    - label: demo
+      url: https://hkchengrex.com/MMAudio/
+  description: "MMAudio: Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis"
+  venue: CVPR25
+
+- title: MMDisCo
+  image: MMDisCo.png
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=agbiPPuSeQ
+    - label: arXiv
+      url: https://arxiv.org/abs/2405.17842
+    - label: code
+      url: https://github.com/SonyResearch/MMDisCo
+  description: "MMDisCo: Multi-Modal Discriminator-Guided Cooperative Diffusion for Joint Audio and Video Generation"
+  venue: ICLR25
+
+- title: SoundCTM
+  image: SoundCTM.png
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=KrK6zXbjfO
+    - label: arXiv
+      url: https://arxiv.org/abs/2405.18503
+    - label: code
+      url: https://github.com/sony/soundctm
+    - label: demo
+      url: https://koichi-saito-sony.github.io/soundctm/
+  description: "SoundCTM: Unifying Score-based and Consistency Models for Full-band Text-to-Sound Generation"
+  venue: ICLR25
+
+- title: Mining Your Own Secrets
+  image: Mining_Your_Own_Secrets.png
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=hUdLs6TqZL
+    - label: arXiv
+      url: https://arxiv.org/abs/2410.00700
+  description: "Mining Your Own Secrets: Diffusion Classifier Scores for Continual Personalization of Text-to-Image Diffusion Models"
+  venue: ICLR25
+
+- title: GenWarp
+  image: genwarp.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2405.17251
+    - label: demo
+      url: https://genwarp-nvs.github.io/
+  description: "GenWarp: Single Image to Novel Views with Semantic-Preserving Generative Warping"
+  venue: NeurIPS24
+
+- title: SpecMaskGIT
+  image: specmaskgit.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2406.17672
+    - label: demo
+      url: https://zzaudio.github.io/SpecMaskGIT/
+  description: "SpecMaskGIT: Masked Generative Modeling of Audio Spectrograms for Efficient Audio Synthesis and Beyond"
+  venue: ISMIR24
+
+- title: Acoustic Inv. Rendering
+  image: hearing_anything_anywhere.png
+  links:
+    - label: CVF
+      url: https://openaccess.thecvf.com/content/CVPR2024/html/Wang_Hearing_Anything_Anywhere_CVPR_2024_paper.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2406.07532
+    - label: dataset
+      url: https://zenodo.org/records/11195833
+    - label: code
+      url: https://github.com/maswang32/hearinganythinganywhere
+    - label: demo
+      url: https://masonlwang.com/hearinganythinganywhere/
+  description: "Hearing Anything Anywhere"
+  venue: CVPR24
+
+- title: BigVSAN Vocoder
+  image: BigVSAN.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2309.02836
+    - label: code
+      url: https://github.com/sony/bigvsan
+    - label: demo
+      url: https://takashishibuyasony.github.io/bigvsan/
+  description: "BigVSAN: Enhancing GAN-based Neural Vocoders with Slicing Adversarial Network"
+  venue: ICASSP24
+
+- title: Zero-/Few-shot SELD
+  image: ZeroFewSELD.png
+  links:
+    - label: IEEE
+      url: https://ieeexplore.ieee.org/document/10448497
+    - label: arXiv
+      url: https://arxiv.org/abs/2309.09223
+  description: "Zero- and Few-shot Sound Event Localization and Detection"
+  venue: ICASSP24
+
+- title: STARSS23
+  image: STARSS23.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2306.09126
+    - label: dataset
+      url: https://zenodo.org/records/7880637
+  description: "STARSS23: An Audio-Visual Dataset of Spatial Recordings of Real Scenes with Spatiotemporal Annotations of Sound Events"
+  venue: NeurIPS23
+
+- title: Diffiner
+  image: Diffiner.png
+  links:
+    - label: ISCA
+      url: https://www.isca-speech.org/archive/interspeech_2023/sawata23_interspeech.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2210.17287
+    - label: code
+      url: https://github.com/sony/diffiner
+  description: "Diffiner: A Versatile Diffusion-based Generative Refiner for Speech Enhancement"
+  venue: INTERSPEECH23
+
+- title: CLIPSep
+  image: CLIPSep.png
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=H-T3F0dMbyj
+    - label: arXiv
+      url: https://arxiv.org/abs/2212.07065
+    - label: code
+      url: https://github.com/sony/CLIPSep
+    - label: demo
+      url: https://sony.github.io/CLIPSep/
+  description: "CLIPSep: Learning Text-queried Sound Separation with Noisy Unlabeled Videos"
+  venue: ICLR23
+
+- title: Sound Event Localization and Detection
+  image: ACCDOA.png
+  links:
+    - label: IEEE
+      url: https://ieeexplore.ieee.org/document/9746384
+    - label: arXiv
+      url: https://arxiv.org/abs/2110.07124
+  description: "Multi-ACCDOA: Localizing and Detecting Overlapping Sounds from the Same Class with Auxiliary Duplicating Permutation Invariant Training"
+  venue: ICASSP22

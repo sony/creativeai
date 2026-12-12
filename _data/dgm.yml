@@ -1,0 +1,275 @@
+# Papers shown in this section. Each entry becomes one tile, in this order.
+#
+# - title: Short name                  (required)
+#   image: file.png                    (required; a file in assets/)
+#   links:                             (shown as [label] buttons)
+#     - label: arXiv
+#       url: https://arxiv.org/abs/...
+#     - label: code
+#       url:                           (empty url = plain text, no link)
+#   description: "Text shown on the tile"   (required; wrapping in double quotes is recommended)
+#   venue: ICLR26                      (optional; green badge)
+#   award: Oral                        (optional; gold badge, needs venue)
+#   applications:                      (optional; extra links under the tile)
+#     - label: SoundGen
+#       url: https://...
+
+- title: LACU
+  image: CUL.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2512.02657
+  description: "Locality-aware continual unlearning (LACU), a framework that stabilizes sequential concept removal"
+  venue: ECCV26
+
+- title: GUDA
+  image: GUDA.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2601.22651
+  description: "Efficiently estimate which training data groups influenced diffusion model outputs"
+  venue: ICML26
+
+- title: Demystifying MaskGIT
+  image: DemystifyingMaskGIT.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2510.04525
+  description: "Theoretically analyzes the MaskGIT sampler, providing a choose-then-sample (CTS) formulation"
+  venue: TMLR
+  award: Featured Certification
+
+- title: MF-RAE
+  image: MeanFlow.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2511.13019
+  description: "Training flow-map models in RAE latent with consistency mid-training for trajectory-aware initialization"
+  venue: CVPR26
+
+- title: ConceptTRAK
+  image: ConceptTRAK.png
+  links:
+    - label: arXiv
+      url: https://www.arxiv.org/abs/2507.06547
+  description: "A framework for identifying which training examples influenced specific concepts within the diffusion model"
+  venue: ICLR26
+
+- title: CMT
+  image: CMT.png
+  links:
+    - label: arXiv
+      url: https://www.arxiv.org/abs/2509.24526
+  description: "CMT reduces the training cost of diffusion-based flow map models by up to 90% while reaching SOTA performance"
+  venue: ICLR26
+
+- title: CODA
+  image: CODA.png
+  links:
+    - label: arXiv
+      url: https://www.arxiv.org/abs/2601.01224
+  description: "Improved object-centric diffusion learning with registers and contrastive alignment"
+  venue: ICLR26
+
+- title: Improved CFG
+  image: DiscreteGuidance.png
+  links:
+    - label: arXiv
+      url: https://www.arxiv.org/abs/2507.08965
+  description: "An improved mechanism for applying classifier-free guidance in discrete diffusion"
+  venue: ICLR26
+
+- title: SONA
+  image: SONA.png
+  links:
+    - label: arXiv
+      url: https://www.arxiv.org/abs/2510.04576
+  description: "Learning conditional, unconditional, and matching-aware discriminator with adaptive weighting mechanism (cSAN)"
+  venue: ICLR26
+
+- title: G2D2
+  image: G2D2.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2410.14710
+  description: "Leveraging discrete diffusion models as priors for inverse problems"
+  venue: TMLR
+  award: J2C Certification
+
+- title: TLoRA
+  image: TLoRA.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2501.08727
+  description: "Propose tensor-decomposition-based PEFT method, showing its effectiveness on T-to-I generation tasks"
+  venue: ICCV25
+
+- title: Di4C
+  image: di4c.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2410.08709
+    - label: code
+      url: https://github.com/sony/di4c
+  description: "Theoretical analysis of limitation of current discrete diffusion and a method for effectively capturing element-wise dependency"
+  venue: ICML25
+
+- title: VCT
+  image: vct.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2502.18197
+    - label: code
+      url: https://github.com/sony/vct
+  description: "Improving Consistency Training with a learned data-noise coupling"
+  venue: ICML25
+
+- title: Memorization
+  image: memorization_attraction_basin.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2411.16738
+    - label: code
+      url: https://github.com/SonyResearch/mitigating_memorization
+  description: "Classifier-Free Guidance inside the Attraction Basin May Cause Memorization"
+  venue: CVPR25
+
+- title: Jump Your Steps
+  image: JYS.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2410.07761
+  description: "A general method to find an optimal sampling schedule for inference in discrete diffusion"
+  venue: ICLR25
+
+- title: HERO-DM
+  image: HERO.svg
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2410.05116
+    - label: demo
+      url: https://hero-dm.github.io/
+  description: "A method that efficiently leverages online human feedback to fine-tune Stable Diffusion for a wide range of tasks"
+  venue: ICLR25
+
+- title: WPSE
+  image: WPSE.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2404.19228
+  description: "An enhanced multimodal representation using weighted point clouds and its theoretical benefits"
+  venue: ICLR25
+  award: Spotlight
+
+- title: PaGoDA
+  image: pagoda_red.svg
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2405.14822
+  description: "A 64x64 pre-trained diffusion model is all you need for 1-step high-resolution SOTA generation"
+  venue: NeurIPS24
+
+- title: CTM
+  image: figure_1_ver2.svg
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2310.02279
+    - label: demo
+      url: https://consistencytrajectorymodel.github.io/CTM/
+  description: "Unified framework enables diverse samplers and 1-step generation SOTAs"
+  venue: ICLR24
+  applications:
+    - label: SoundGen
+      url: https://arxiv.org/abs/2405.18503
+
+- title: SAN
+  image: SAN.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2301.12811
+    - label: code
+      url: https://github.com/sony/san
+    - label: demo
+      url: https://ytakida.github.io/san/
+  description: "Enhancing GAN with metrizable discriminators"
+  venue: ICLR24
+  applications:
+    - label: Vocoder
+      url: https://arxiv.org/abs/2309.02836
+
+- title: MPGD
+  image: MPGD.png
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2311.16424
+    - label: demo
+      url: https://kellyyutonghe.github.io/mpgd/
+  description: "Fast, Efficient, Training-Free, and Controllable diffusion-based generation method"
+  venue: ICLR24
+
+- title: HQ-VAE
+  image: hqvae.png
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=xqAVkqrLjx
+    - label: arXiv
+      url: https://arxiv.org/abs/2401.00365
+  description: "Generalizing hierarchical VQ-VAEs with a Bayesian framework"
+  venue: TMLR
+
+- title: FP-Diffusion
+  image: ScoreFPE_3Doutline_single.gif
+  links:
+    - label: PMLR
+      url: https://proceedings.mlr.press/v202/lai23d.html
+    - label: code
+      url: https://github.com/sony/fp-diffusion
+  description: "Improving density estimation of diffusion"
+  venue: ICML23
+
+- title: GibbsDDRM
+  image: GibbsDDRM.png
+  links:
+    - label: PMLR
+      url: https://proceedings.mlr.press/v202/murata23a.html
+    - label: code
+      url: https://github.com/sony/gibbsddrm
+  description: "Achieving blind inversion using DDPM"
+  venue: ICML23
+  award: Oral
+  applications:
+    - label: DeReverb
+      url: https://arxiv.org/abs/2211.04124
+    - label: SpeechEnhance
+      url: https://arxiv.org/abs/2210.17287
+
+# - title: Consistency-type Models
+#   image: ctm_thumbnail.png
+#   links:
+#     - label: arXiv
+#       url: https://arxiv.org/abs/2306.00367
+#   description: "Theoretically unified framework for \"consistency\" on diffusion model"
+#   venue: ICML23 SPIGM Workshop
+
+- title: SQ-VAE
+  image: sqvae.png
+  image_link: https://proceedings.mlr.press/v162/takida22a.html
+  links:
+    - label: PMLR
+      url: https://proceedings.mlr.press/v162/takida22a.html
+    - label: arXiv
+      url: https://arxiv.org/abs/2205.07547
+    - label: code
+      url: https://github.com/sony/sqvae
+  description: "Improving codebook utilization and training stability"
+  venue: ICML22
+
+- title: AR-ELBO
+  image: ar-elbo.png
+  links:
+    - label: Elsevier
+      url: https://www.sciencedirect.com/science/article/pii/S0925231222010591
+    - label: arXiv
+      url: https://arxiv.org/abs/2102.08663
+  description: "Mitigating oversmoothness in VAE"
+  venue: Neurocomputing

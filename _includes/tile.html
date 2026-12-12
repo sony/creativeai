@@ -1,0 +1,32 @@
+{%- assign p = include.paper -%}
+	<div class="tile">
+		<h3>{{ p.title }}</h3>
+{%- if p.image_link %}
+		<a href="{{ p.image_link }}"><img loading="lazy" src="./assets/{{ p.image }}"></a>
+{%- else %}
+		<img loading="lazy" src="./assets/{{ p.image }}">
+{%- endif %}
+		<h5>
+{%- for link in p.links %}
+{%- if link.url %}
+			<a href="{{ link.url }}">[{{ link.label }}]</a>
+{%- else %}
+			[{{ link.label }}]
+{%- endif %}
+{%- endfor %}
+		</h5>
+		<p>{{ p.description }}</p>
+{%- if p.venue %}
+		<div class="tile_venue">{{ p.venue }}</div>
+{%- endif %}
+{%- if p.award %}
+		<div class="tile_award">{{ p.award }}</div>
+{%- endif %}
+{%- if p.applications %}
+		<p>Applications:<br/>
+{%- for link in p.applications %}
+			<a href="{{ link.url }}">[{{ link.label }}]</a>
+{%- endfor %}
+		</p>
+{%- endif %}
+	</div>
