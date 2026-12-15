@@ -68,6 +68,8 @@
       url: https://link.springer.com/chapter/10.1007/978-3-032-37020-4_37
     - label: arXiv
       url: https://arxiv.org/abs/2506.20995
+    - label: code
+      url: https://github.com/SonyResearch/step-by-step-v2a
     - label: demo
       url: https://ahykw.github.io/sbsv2a/
   description: "Step-by-Step Video-to-Audio Synthesis via Negative Audio Guidance"
