@@ -11,6 +11,31 @@
 #   venue: ICLR26                      (optional; green badge)
 #   award: Oral                        (optional; gold badge, needs venue)
 
+- title: V2SA-Bench
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=o8dMgzvbS7
+    - label: arXiv
+      url: https://arxiv.org/abs/2611.40630
+    - label: demo
+      url: https://sakshamsingh1.github.io/v2sa-bench_webpage/
+  description: "V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation"
+  venue: ICLR27
+
+- title: TacitV2A
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=f8mnyG0oJI
+  description: "Generating Visual Sounds The Hard Way"
+  venue: ICLR27
+
+- title: PhysHuman
+  links:
+    - label: OpenReview
+      url: https://openreview.net/forum?id=lCtpemmPim
+  description: "PhysHuman: Physics Aware Human and Object Interaction Video and Dynamics Joint Generation"
+  venue: ICLR27
+
 - title: OmniUE
   image: OmniUE.png
   links:
