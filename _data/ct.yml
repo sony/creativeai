@@ -12,6 +12,7 @@
 #   award: Oral                        (optional; gold badge, needs venue)
 
 - title: V2SA-Bench
+  image: V2SA-Bench.png
   links:
     - label: OpenReview
       url: https://openreview.net/forum?id=o8dMgzvbS7
@@ -23,6 +24,7 @@
   venue: ICLR27
 
 - title: TacitV2A
+  image: TacitV2A.png
   links:
     - label: OpenReview
       url: https://openreview.net/forum?id=f8mnyG0oJI
@@ -30,6 +32,7 @@
   venue: ICLR27
 
 - title: PhysHuman
+  image: PhysHuman.png
   links:
     - label: OpenReview
       url: https://openreview.net/forum?id=lCtpemmPim
